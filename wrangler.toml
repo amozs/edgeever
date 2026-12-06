@@ -24,7 +24,7 @@ run_worker_first = ["/api/*", "/mcp", "/mcp/*", "/.well-known/oauth-protected-re
 [[d1_databases]]
 binding = "DB"
 database_name = "edgeever"
-database_id = "59e46091-f12b-404e-8dfd-372be8e09a37"
+database_id = "11e5fa61-f40d-415e-b5f3-c48efff37567"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
